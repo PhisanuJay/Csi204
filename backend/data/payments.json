@@ -86,10 +86,12 @@
     "id": "e75f8622-147e-4553-8901-fae176adeabe",
     "bookingId": "ae727182-cb8a-4c21-b7bc-94a3855054c9",
     "slipImage": "/uploads/1784093931246-599123526.webp",
-    "status": "pending",
+    "status": "verified",
     "submittedAt": "2026-07-15T05:38:54.067Z",
-    "verifiedAt": null,
-    "verifiedBy": null
+    "verifiedAt": "2026-07-21T21:42:45.602Z",
+    "verifiedBy": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "rejectReason": null,
+    "updatedAt": "2026-07-21T21:42:45.602Z"
   },
   {
     "id": "99d927a0-8267-4159-b10b-2967faf8a3de",
@@ -139,5 +141,16 @@
     "verifiedBy": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
     "rejectReason": null,
     "updatedAt": "2026-07-19T20:04:11.553Z"
+  },
+  {
+    "id": "878751ff-fc3a-484a-8360-a261c0f53e82",
+    "bookingId": "1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "slipImage": "/uploads/1784670292554-186438709.jpeg",
+    "status": "verified",
+    "submittedAt": "2026-07-21T21:44:58.951Z",
+    "verifiedAt": "2026-07-21T21:45:30.134Z",
+    "verifiedBy": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "rejectReason": null,
+    "updatedAt": "2026-07-21T21:45:30.135Z"
   }
 ]

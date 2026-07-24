@@ -670,5 +670,103 @@
     "details": "คืนเงินมัดจำ 1500 บาท การจอง 45a640de-f342-41ca-b2fe-647ddef21759",
     "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
     "createdAt": "2026-07-19T20:06:59.455Z"
+  },
+  {
+    "id": "3fc2bf38-3dba-45cf-a871-c09be67aebaa",
+    "action": "verify_payment",
+    "details": "ตรวจสอบการชำระเงิน e75f8622-147e-4553-8901-fae176adeabe -> verified",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:42:45.621Z"
+  },
+  {
+    "id": "7646b9e1-be0f-452f-86fe-2c9e09bd9b6f",
+    "action": "update_booking_status",
+    "details": "อัปเดตสถานะ ae727182-cb8a-4c21-b7bc-94a3855054c9 เป็น ready_to_ship",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:42:51.180Z"
+  },
+  {
+    "id": "2e491da0-44cf-4d14-aa8a-53d69ece130d",
+    "action": "update_booking_status",
+    "details": "อัปเดตสถานะ sim-ship-ready เป็น delivered",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:44:06.691Z"
+  },
+  {
+    "id": "56c6cd27-0505-4445-adee-1bc39bcf46de",
+    "action": "create_booking",
+    "details": "สร้างการจอง 1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "createdAt": "2026-07-21T21:44:47.146Z"
+  },
+  {
+    "id": "82f0008a-67c2-4b5c-b6d3-4a64448feafa",
+    "action": "upload_slip",
+    "details": "อัปโหลดสลิป การจอง 1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "createdAt": "2026-07-21T21:44:58.974Z"
+  },
+  {
+    "id": "fa50e678-048f-461a-935e-afbf03497702",
+    "action": "verify_payment",
+    "details": "ตรวจสอบการชำระเงิน 878751ff-fc3a-484a-8360-a261c0f53e82 -> verified",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:45:30.153Z"
+  },
+  {
+    "id": "e85cf02e-e4bb-45bd-a2fb-8d7e59a4d98b",
+    "action": "update_booking_status",
+    "details": "อัปเดตสถานะ 1c77bd3e-563c-49f3-b441-f6562aabe599 เป็น ready_to_ship",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:45:35.864Z"
+  },
+  {
+    "id": "86281023-7636-44c4-98b0-5a1f5717bf26",
+    "action": "update_booking_status",
+    "details": "อัปเดตสถานะ e9209c2d-db41-4ce7-9a05-f8dc1a35f341 เป็น out_for_delivery",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:45:45.196Z"
+  },
+  {
+    "id": "4d5e13e6-3a71-4a77-8ceb-87c181d621f8",
+    "action": "update_booking_status",
+    "details": "อัปเดตสถานะ 1c77bd3e-563c-49f3-b441-f6562aabe599 เป็น out_for_delivery",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:45:56.393Z"
+  },
+  {
+    "id": "046c7088-5d89-4721-b419-22f2a32395f7",
+    "action": "update_booking_status",
+    "details": "อัปเดตสถานะ ae727182-cb8a-4c21-b7bc-94a3855054c9 เป็น out_for_delivery",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:46:00.026Z"
+  },
+  {
+    "id": "8ee1e953-7d51-48a4-86ea-bd5b646e69ed",
+    "action": "pickup",
+    "details": "ยืนยันได้รับชุด การจอง 1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "createdAt": "2026-07-21T21:47:57.431Z"
+  },
+  {
+    "id": "bf3a911e-a026-435e-8f8c-7871913d564b",
+    "action": "submit_return",
+    "details": "ลูกค้าแจ้งส่งคืน การจอง 1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "createdAt": "2026-07-21T21:52:35.024Z"
+  },
+  {
+    "id": "827ef86b-4719-4ee0-9790-0d2a88caff89",
+    "action": "return",
+    "details": "รับคืนชุดเข้าคลัง การจอง 1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:53:32.198Z"
+  },
+  {
+    "id": "c81adac3-0ff1-41c4-9900-e6d51f22c93a",
+    "action": "refund",
+    "details": "คืนเงินมัดจำ 1500 บาท การจอง 1c77bd3e-563c-49f3-b441-f6562aabe599",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "createdAt": "2026-07-21T21:53:32.251Z"
   }
 ]

@@ -937,5 +937,213 @@
     "message": "เงินมัดจำของคุณได้รับการคืนแล้ว จำนวน 1,500 บาท",
     "isRead": false,
     "createdAt": "2026-07-19T20:06:59.452Z"
+  },
+  {
+    "id": "ec7687c5-3c41-4769-9366-60cbb80fe4fe",
+    "userId": "54a40d6b-79b9-4901-b941-6db9948482bf",
+    "type": "return_reminder",
+    "message": "ใกล้ถึงกำหนดคืนชุดแล้ว กรุณาคืนภายใน 23/7/2569",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:41:53.772Z"
+  },
+  {
+    "id": "3868d7bb-ee7e-42e9-b8dc-8d1bedba16c0",
+    "userId": "c8b11912-4978-4724-9b58-c7a31191378d",
+    "type": "return_reminder",
+    "message": "ใกล้ถึงกำหนดคืนชุดแล้ว กรุณาคืนภายใน {date}",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:41:53.779Z"
+  },
+  {
+    "id": "28b325b6-e86a-4413-b7f5-04e4a72ca498",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "type": "return_reminder",
+    "message": "ใกล้ถึงกำหนดคืนชุดแล้ว กรุณาคืนภายใน {date}",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:41:53.782Z"
+  },
+  {
+    "id": "1234404f-17ed-453e-9ff9-430fabe934fc",
+    "userId": "74ef22ea-cbea-4ad0-b377-223262d9e001",
+    "type": "payment_verified",
+    "message": "การชำระเงินได้รับการยืนยันแล้ว",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:42:45.609Z"
+  },
+  {
+    "id": "a956b48a-5fcd-4a39-86d5-394beee9b572",
+    "userId": "c8b11912-4978-4724-9b58-c7a31191378d",
+    "type": "preparing",
+    "message": "ยืนยันสลิปแล้ว — จัดเตรียมชุด เลขจอง ae727182…",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:42:45.614Z"
+  },
+  {
+    "id": "22543bda-d03c-4625-a08a-009298056430",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "type": "preparing",
+    "message": "ยืนยันสลิปแล้ว — จัดเตรียมชุด เลขจอง ae727182…",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:42:45.618Z"
+  },
+  {
+    "id": "9a1c67ce-7f0b-4513-b9c4-1417e82c9a9d",
+    "userId": "74ef22ea-cbea-4ad0-b377-223262d9e001",
+    "type": "ready_to_ship",
+    "message": "ชุดครุยของคุณพร้อมจัดส่งแมสเซนเจอร์แล้ว",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:42:51.173Z"
+  },
+  {
+    "id": "50d7d4b8-9778-4ede-93ae-ec9f12d27590",
+    "userId": "74ef22ea-cbea-4ad0-b377-223262d9e001",
+    "type": "delivered",
+    "message": "ชุดครุยถูกส่งถึงแล้ว เมื่อใช้งานเสร็จกรุณาส่งคืนด้วยตนเอง",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:06.684Z"
+  },
+  {
+    "id": "0a845bd0-b849-49c9-bce5-59aafc11a13b",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "booking_success",
+    "message": "การจองของคุณสำเร็จแล้ว กรุณาชำระเงินภายใน 24 ชั่วโมง",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:47.133Z"
+  },
+  {
+    "id": "6581308e-a4c5-4615-adf7-dc80d00028df",
+    "userId": "c8b11912-4978-4724-9b58-c7a31191378d",
+    "type": "new_booking",
+    "message": "มีการจองใหม่จาก ลูกค้าทดสอบ — รอชำระเงิน",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:47.140Z"
+  },
+  {
+    "id": "f5d6cd24-a5ca-4fb8-b359-9afb89012200",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "type": "new_booking",
+    "message": "มีการจองใหม่จาก ลูกค้าทดสอบ — รอชำระเงิน",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:47.144Z"
+  },
+  {
+    "id": "50f72acd-ddc7-42a5-8548-6322c309066b",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "payment_submitted",
+    "message": "ได้รับสลิปของคุณแล้ว การจองอยู่ระหว่างรออนุมัติ",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:58.961Z"
+  },
+  {
+    "id": "93f9f873-dbba-42b4-a0c7-b05731d55d01",
+    "userId": "c8b11912-4978-4724-9b58-c7a31191378d",
+    "type": "slip_pending",
+    "message": "มีสลิปใหม่รอตรวจ — เลขจอง 1c77bd3e…",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:58.966Z"
+  },
+  {
+    "id": "1b74e1d0-6dab-4052-95bf-70b01c0d73d4",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "type": "slip_pending",
+    "message": "มีสลิปใหม่รอตรวจ — เลขจอง 1c77bd3e…",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:44:58.971Z"
+  },
+  {
+    "id": "fc6122bc-5c22-4ed0-b195-7ae8d6a5934b",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "payment_verified",
+    "message": "การชำระเงินได้รับการยืนยันแล้ว",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:45:30.142Z"
+  },
+  {
+    "id": "59ed2cdb-58d9-4403-a77c-09d752d7fa25",
+    "userId": "c8b11912-4978-4724-9b58-c7a31191378d",
+    "type": "preparing",
+    "message": "ยืนยันสลิปแล้ว — จัดเตรียมชุด เลขจอง 1c77bd3e…",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:45:30.146Z"
+  },
+  {
+    "id": "43b64e41-d067-4ca0-a333-7a3c09c2f38d",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "type": "preparing",
+    "message": "ยืนยันสลิปแล้ว — จัดเตรียมชุด เลขจอง 1c77bd3e…",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:45:30.150Z"
+  },
+  {
+    "id": "68c1a391-aa3f-4745-b88b-994dc39f69a4",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "ready_to_ship",
+    "message": "ชุดครุยของคุณพร้อมจัดส่งแมสเซนเจอร์แล้ว",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:45:35.859Z"
+  },
+  {
+    "id": "bfc6897c-4886-435c-8376-ffdfe4ad4ec8",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "out_for_delivery",
+    "message": "แมสเซนเจอร์กำลังนำส่งชุดครุยให้คุณ",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:45:45.192Z"
+  },
+  {
+    "id": "0a985ddb-6fd3-41f7-97b2-e76ca1aed95d",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "out_for_delivery",
+    "message": "แมสเซนเจอร์กำลังนำส่งชุดครุยให้คุณ",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:45:56.387Z"
+  },
+  {
+    "id": "8fcd6575-5111-4704-a468-d9004d9742d8",
+    "userId": "74ef22ea-cbea-4ad0-b377-223262d9e001",
+    "type": "out_for_delivery",
+    "message": "แมสเซนเจอร์กำลังนำส่งชุดครุยให้คุณ",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:46:00.020Z"
+  },
+  {
+    "id": "f8fd1cba-23d9-46c2-958d-9558e1602670",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "return_submitted",
+    "message": "เราได้รับการแจ้งส่งคืนชุดแล้ว รอพนักงานตรวจรับเข้าคลัง",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:52:35.013Z"
+  },
+  {
+    "id": "76c297ae-105b-461a-b308-3cd7bc231480",
+    "userId": "c8b11912-4978-4724-9b58-c7a31191378d",
+    "type": "return_submitted",
+    "message": "เราได้รับการแจ้งส่งคืนชุดแล้ว รอพนักงานตรวจรับเข้าคลัง",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:52:35.019Z"
+  },
+  {
+    "id": "d2476bbe-4fb4-4eeb-b517-4acf9e8c9dc3",
+    "userId": "87ed5a66-f886-4f6c-b41f-76d577a724e5",
+    "type": "return_submitted",
+    "message": "เราได้รับการแจ้งส่งคืนชุดแล้ว รอพนักงานตรวจรับเข้าคลัง",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:52:35.022Z"
+  },
+  {
+    "id": "86054cc9-b980-4411-ae0c-290064142de2",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "returned",
+    "message": "พนักงานได้รับชุดคืนแล้ว กำลังดำเนินการคืนมัดจำ",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:53:32.195Z"
+  },
+  {
+    "id": "0295da9c-7b47-4288-b45f-83281ded93e7",
+    "userId": "b0e2aa38-952a-4e93-8257-7c384f859049",
+    "type": "deposit_refunded",
+    "message": "เงินมัดจำของคุณได้รับการคืนแล้ว จำนวน 1,500 บาท",
+    "isRead": false,
+    "createdAt": "2026-07-21T21:53:32.249Z"
   }
 ]
